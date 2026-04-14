@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "p8pkGMIs3yyUtoc/3/p9aj2tfm8gNe/DcZhfzTACQ6E=",
+  "Source": "AIKnowledgeAssistant.API",
+  "BasePath": "_content/AIKnowledgeAssistant.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

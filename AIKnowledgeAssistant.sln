@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIKnowledgeAssistant.API", "AIKnowledgeAssistant.API\AIKnowledgeAssistant.API.csproj", "{89C332C6-54EE-46FA-A99D-C932491B3ABB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIKnowledgeAssistant.Domain", "AIKnowledgeAssistant.Domain\AIKnowledgeAssistant.Domain.csproj", "{7231CED9-405C-4921-8DCE-D0085883DAC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIKnowledgeAssistant.Application", "AIKnowledgeAssistant.Application\AIKnowledgeAssistant.Application.csproj", "{77C215EA-C40F-4708-84A7-46CBDE6C7440}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIKnowledgeAssistant.Infrastructure", "AIKnowledgeAssistant.Infrastructure\AIKnowledgeAssistant.Infrastructure.csproj", "{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "AIKnowledgeAssistant.Web", "AIKnowledgeAssistant.Web\", "{2F404C8C-17C4-47D7-859F-240DF3B0F777}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_65359"
+		Debug.AspNetCompiler.PhysicalPath = "AIKnowledgeAssistant.Web\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_65359\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_65359"
+		Release.AspNetCompiler.PhysicalPath = "AIKnowledgeAssistant.Web\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_65359\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "65359"
+		SlnRelativePath = "AIKnowledgeAssistant.Web\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89C332C6-54EE-46FA-A99D-C932491B3ABB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89C332C6-54EE-46FA-A99D-C932491B3ABB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89C332C6-54EE-46FA-A99D-C932491B3ABB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89C332C6-54EE-46FA-A99D-C932491B3ABB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7231CED9-405C-4921-8DCE-D0085883DAC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7231CED9-405C-4921-8DCE-D0085883DAC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7231CED9-405C-4921-8DCE-D0085883DAC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7231CED9-405C-4921-8DCE-D0085883DAC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77C215EA-C40F-4708-84A7-46CBDE6C7440}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77C215EA-C40F-4708-84A7-46CBDE6C7440}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77C215EA-C40F-4708-84A7-46CBDE6C7440}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77C215EA-C40F-4708-84A7-46CBDE6C7440}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F404C8C-17C4-47D7-859F-240DF3B0F777}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F404C8C-17C4-47D7-859F-240DF3B0F777}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F404C8C-17C4-47D7-859F-240DF3B0F777}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F404C8C-17C4-47D7-859F-240DF3B0F777}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\bin\Debug\net9.0\AIKnowledgeAssistant.Application.deps.json
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\bin\Debug\net9.0\AIKnowledgeAssistant.Application.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\bin\Debug\net9.0\AIKnowledgeAssistant.Application.pdb
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\bin\Debug\net9.0\AIKnowledgeAssistant.Domain.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\bin\Debug\net9.0\AIKnowledgeAssistant.Domain.pdb
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.csproj.AssemblyReference.cache
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.AssemblyInfoInputs.cache
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.AssemblyInfo.cs
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.csproj.CoreCompileInputs.cache
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowle.4666B82C.Up2Date
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\refint\AIKnowledgeAssistant.Application.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\AIKnowledgeAssistant.Application.pdb
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Application\obj\Debug\net9.0\ref\AIKnowledgeAssistant.Application.dll

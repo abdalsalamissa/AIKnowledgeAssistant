@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Zetta\\AIKnowledgeAssistant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\abstractions\\idocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\abstractions\\idocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\chat\\chat.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\chat\\chat.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\chat\\chat.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\chat\\chat.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\services\\chat.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\services\\chat.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\ai\\geminillmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\ai\\geminillmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|solutionrelative:aiknowledgeassistant.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\chat\\chat.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\chat\\chat.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\chat\\chat.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\chat\\chat.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\services\\chat.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\services\\chat.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|D:\\Zetta\\AIKnowledgeAssistant\\aiknowledgeassistant.web\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2F404C8C-17C4-47D7-859F-240DF3B0F777}|D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web|solutionrelative:aiknowledgeassistant.web\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.api\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|solutionrelative:aiknowledgeassistant.api\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\ai\\pdftextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\ai\\pdftextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\vector\\sqlitevectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\vector\\sqlitevectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\services\\documentingestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\services\\documentingestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|solutionrelative:aiknowledgeassistant.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.api\\controllers\\askcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89C332C6-54EE-46FA-A99D-C932491B3ABB}|AIKnowledgeAssistant.API\\AIKnowledgeAssistant.API.csproj|solutionrelative:aiknowledgeassistant.api\\controllers\\askcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\persistence\\documentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\persistence\\documentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\persistence\\chunkembedding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\persistence\\chunkembedding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\persistence\\chunkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\persistence\\chunkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\abstractions\\ichunkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\abstractions\\ichunkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7231CED9-405C-4921-8DCE-D0085883DAC2}|AIKnowledgeAssistant.Domain\\AIKnowledgeAssistant.Domain.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.domain\\entities\\documentchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7231CED9-405C-4921-8DCE-D0085883DAC2}|AIKnowledgeAssistant.Domain\\AIKnowledgeAssistant.Domain.csproj|solutionrelative:aiknowledgeassistant.domain\\entities\\documentchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\abstractions\\ivectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\abstractions\\ivectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.infrastructure\\ai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5D50C6-F58E-4DA5-AAD1-776A22E93275}|AIKnowledgeAssistant.Infrastructure\\AIKnowledgeAssistant.Infrastructure.csproj|solutionrelative:aiknowledgeassistant.infrastructure\\ai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdalaziz\\AppData\\Roaming\\Microsoft\\UserSecrets\\7c26a51a-ddba-44db-adcc-dc9a32b1c131\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\abstractions\\illmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\abstractions\\illmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.application\\abstractions\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C215EA-C40F-4708-84A7-46CBDE6C7440}|AIKnowledgeAssistant.Application\\AIKnowledgeAssistant.Application.csproj|solutionrelative:aiknowledgeassistant.application\\abstractions\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7231CED9-405C-4921-8DCE-D0085883DAC2}|AIKnowledgeAssistant.Domain\\AIKnowledgeAssistant.Domain.csproj|d:\\zetta\\aiknowledgeassistant\\aiknowledgeassistant.domain\\entities\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7231CED9-405C-4921-8DCE-D0085883DAC2}|AIKnowledgeAssistant.Domain\\AIKnowledgeAssistant.Domain.csproj|solutionrelative:aiknowledgeassistant.domain\\entities\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chat.ts",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.ts",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.ts",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.ts",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-02T14:35:38.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chat.spec.ts",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.spec.ts",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.spec.ts",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.spec.ts",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-02T14:35:37.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "chat.ts",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\services\\chat.ts",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\services\\chat.ts",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\services\\chat.ts",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\services\\chat.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-02T14:28:08.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "chat.spec.ts",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\services\\chat.spec.ts",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\services\\chat.spec.ts",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\services\\chat.spec.ts",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\services\\chat.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-02T14:28:03.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IDocumentRepository.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IDocumentRepository.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Abstractions\\IDocumentRepository.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IDocumentRepository.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Abstractions\\IDocumentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:46:39.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DocumentIngestionService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Services\\DocumentIngestionService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Services\\DocumentIngestionService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Services\\DocumentIngestionService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Services\\DocumentIngestionService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAjwDsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:45:21.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Program.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.API\\Program.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Program.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:35:40.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GeminiLLMService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\GeminiLLMService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\AI\\GeminiLLMService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\GeminiLLMService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\AI\\GeminiLLMService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:59:55.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\index.html",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\index.html",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\index.html",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-02T14:37:22.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "chat.html",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.html",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.html",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.html",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-02T14:36:47.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "chat.scss",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.scss",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.scss",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.scss",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\chat\\chat.scss",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2026-03-02T14:36:59.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AskController.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\AskController.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.API\\Controllers\\AskController.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\AskController.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.API\\Controllers\\AskController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:27:52.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.API\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\TestController.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.API\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:01:57.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "app.config.ts",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\app.config.ts",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Web\\src\\app\\app.config.ts",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Web\\src\\app\\app.config.ts",
+              "RelativeToolTip": "AIKnowledgeAssistant.Web\\src\\app\\app.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-02T14:28:40.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.API\\Controllers\\UploadController.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.API\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.API\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:48:52.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SqliteVectorStore.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Vector\\SqliteVectorStore.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\Vector\\SqliteVectorStore.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Vector\\SqliteVectorStore.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\Vector\\SqliteVectorStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:40:11.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PdfTextExtractor.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\PdfTextExtractor.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\AI\\PdfTextExtractor.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\PdfTextExtractor.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\AI\\PdfTextExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:44:29.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DocumentRepository.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\DocumentRepository.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\Persistence\\DocumentRepository.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\DocumentRepository.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\Persistence\\DocumentRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:47:21.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IChunkRepository.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IChunkRepository.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Abstractions\\IChunkRepository.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IChunkRepository.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Abstractions\\IChunkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:32:00.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChunkRepository.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkRepository.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkRepository.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkRepository.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:32:53.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RagService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Services\\RagService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Services\\RagService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Services\\RagService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Services\\RagService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAywDgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:24:12.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChunkEmbedding.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkEmbedding.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkEmbedding.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkEmbedding.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\Persistence\\ChunkEmbedding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:34:48.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DocumentChunk.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Domain\\Entities\\DocumentChunk.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Domain\\Entities\\DocumentChunk.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Domain\\Entities\\DocumentChunk.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Domain\\Entities\\DocumentChunk.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:24:52.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA/wCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:32:35.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\abdalaziz\\AppData\\Roaming\\Microsoft\\UserSecrets\\7c26a51a-ddba-44db-adcc-dc9a32b1c131\\secrets.json",
+              "ToolTip": "C:\\Users\\abdalaziz\\AppData\\Roaming\\Microsoft\\UserSecrets\\7c26a51a-ddba-44db-adcc-dc9a32b1c131\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T13:55:46.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GeminiEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\GeminiEmbeddingService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Infrastructure\\AI\\GeminiEmbeddingService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Infrastructure\\AI\\GeminiEmbeddingService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Infrastructure\\AI\\GeminiEmbeddingService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvzsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:57:13.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IVectorStore.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IVectorStore.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Abstractions\\IVectorStore.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IVectorStore.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Abstractions\\IVectorStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:28:08.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ILLMService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\ILLMService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Abstractions\\ILLMService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\ILLMService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Abstractions\\ILLMService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:27:36.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Application\\Abstractions\\IEmbeddingService.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Application\\Abstractions\\IEmbeddingService.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Application\\Abstractions\\IEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:27:06.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Document.cs",
+              "DocumentMoniker": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Domain\\Entities\\Document.cs",
+              "RelativeDocumentMoniker": "AIKnowledgeAssistant.Domain\\Entities\\Document.cs",
+              "ToolTip": "D:\\Zetta\\AIKnowledgeAssistant\\AIKnowledgeAssistant.Domain\\Entities\\Document.cs",
+              "RelativeToolTip": "AIKnowledgeAssistant.Domain\\Entities\\Document.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T13:23:34.284Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

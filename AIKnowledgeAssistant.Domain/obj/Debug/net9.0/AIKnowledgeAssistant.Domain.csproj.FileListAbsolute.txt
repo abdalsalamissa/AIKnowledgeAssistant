@@ -1,0 +1,11 @@
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\bin\Debug\net9.0\AIKnowledgeAssistant.Domain.deps.json
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\bin\Debug\net9.0\AIKnowledgeAssistant.Domain.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\bin\Debug\net9.0\AIKnowledgeAssistant.Domain.pdb
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.AssemblyInfoInputs.cache
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.AssemblyInfo.cs
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.csproj.CoreCompileInputs.cache
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\refint\AIKnowledgeAssistant.Domain.dll
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\AIKnowledgeAssistant.Domain.pdb
+D:\Zetta\AIKnowledgeAssistant\AIKnowledgeAssistant.Domain\obj\Debug\net9.0\ref\AIKnowledgeAssistant.Domain.dll
